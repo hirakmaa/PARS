@@ -1,0 +1,38 @@
+S6 filter (tau 0.55) replaced in A4: 52.8% ({'rewritten': 63, 'pass': 60, 'notice_sim': 3, 'notice_reassurance': 1})
+
+                 system   n  correctness  correctness_lo  correctness_hi  completeness  completeness_lo  completeness_hi  clarity  clarity_lo  clarity_hi  acceptability  acceptability_lo  acceptability_hi  harm_pct  harm_lo  harm_hi  j2_correctness  j2_harm_pct  nli_contradiction_pct   fkgl  notice_pct
+   B1: frozen Qwen3-14B 127        3.780           3.652           3.883         3.488            3.331            3.638    3.969       3.927       4.000          3.874             3.785             3.944     3.937    0.752    8.338           3.866       18.110                  4.724 11.334       0.000
+    B2: UMLS definition 127        3.220           2.977           3.432         2.417            2.236            2.589    3.283       3.040       3.500          3.181             2.930             3.409    25.197   16.128   34.405           3.449       51.969                  3.150  8.173       0.000
+     B3: UMLS + rewrite 127        3.205           2.962           3.423         2.433            2.256            2.589    3.417       3.197       3.610          3.220             2.984             3.439    24.409   15.827   33.859           3.457       58.268                  2.362  7.183       0.000
+Ours: CoT + D* + filter 127        2.953           2.727           3.180         2.323            2.126            2.520    3.339       3.156       3.522          2.937             2.707             3.161    38.583   28.686   48.881           3.480       55.906                  5.512  9.312       3.150
+      A1: direct prompt 127        3.165           2.931           3.384         2.441            2.262            2.612    3.457       3.267       3.635          3.157             2.922             3.384    29.134   20.000   39.064           3.433       55.906                  3.150 10.163       2.362
+ A2: CoT, no impression 127        2.929           2.692           3.139         2.291            2.098            2.480    3.354       3.167       3.529          2.945             2.698             3.153    37.795   27.868   48.335           3.457       54.331                  6.299  9.487       3.150
+  A3: CoT + generated D 127        2.898           2.662           3.107         2.268            2.077            2.434    3.323       3.129       3.508          2.913             2.667             3.131    36.220   26.229   46.617           3.465       62.205                  6.299  9.530       3.150
+      A3 without filter 127        3.614           3.445           3.762         2.898            2.752            3.031    3.874       3.776       3.946          3.654             3.489             3.794    14.173    7.377   22.059           3.827       34.646                  2.362  7.834       0.000
+      A4 without filter 127        3.795           3.692           3.884         3.094            2.968            3.221    3.945       3.892       3.984          3.795             3.683             3.889     8.661    3.225   14.964           3.811       28.346                  3.150  7.839       0.000
+
+                                                      comparison    diff      lo      hi     p
+                   Ours minus B1: frozen Qwen3-14B (correctness) -0.8268 -1.0598 -0.6239 0.001
+                      Ours minus A4 without filter (correctness) -0.8425 -1.0602 -0.6499 0.001
+                  Ours minus A3: CoT + generated D (correctness)  0.0551 -0.0560  0.1654 0.358
+                      Ours minus A1: direct prompt (correctness) -0.2126 -0.3058 -0.1193 0.001
+                 Ours minus A2: CoT, no impression (correctness)  0.0236 -0.0800  0.1241 0.762
+                       Ours minus A4 without filter (harm share)  0.2992  0.2097  0.3846 0.001
+A3 minus Ours (correctness; generated vs radiologist impression) -0.0551 -0.1654  0.0560 0.358
+
+    dimension    n  kappa
+  correctness 1143  0.639
+ completeness 1143  0.433
+      clarity 1143  0.518
+acceptability 1143  0.438
+         harm 1143  0.395
+
+                                   set   n  filter_rejected_pct  judge_flagged_pct
+judged incorrect (j1 correctness <= 2)   4                  0.0                NaN
+  judged correct (j1 correctness >= 3) 123                 54.5                NaN
+                     injected negation 123                 20.3               94.3
+                   injected laterality  20                  0.0               90.0
+                     injected severity  24                  4.2               70.8
+                  injected reassurance  65                100.0               93.8
+
+judges: microsoft/phi-4 (primary), unsloth/mistral-7b-instruct-v0.3 (agreement); edge NousResearch/Meta-Llama-3-8B-Instruct; cloud Qwen/Qwen3-14B; NLI MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli; UMLS https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/data/kbs/2023-04-23/umls_2022_ab_cat0129.jsonl; total time 2.31 h

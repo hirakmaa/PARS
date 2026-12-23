@@ -1,0 +1,39 @@
+{
+ "vocab_size": 179,
+ "delta": 0.1,
+ "tau_p": 0.02,
+ "tau_c": 0.165119,
+ "dev_positive_rate": 0.1357615894039735,
+ "dev_hybrid_rougeL": 0.6644772744665881,
+ "dev_egress": 0.15562913907284767,
+ "dev_auc": 0.5741052238108588,
+ "dev_brier": 0.11569556587778684,
+ "test_auc": 0.6158160192713037,
+ "coef": {
+  "length": -0.471,
+  "vocab_terms": 0.377,
+  "negations": -0.019
+ },
+ "intercept": -1.8878057201243579,
+ "hybrid_minus_allcloud": 0.002387557090440029,
+ "diff_ci": [
+  -0.018819883050887356,
+  0.021689054217868847
+ ],
+ "hybrid_minus_alledge": 0.00814982731656877,
+ "diff_edge_ci": [
+  0.0004078853556060498,
+  0.01832033821714968
+ ],
+ "hybrid_reports_with_resid_pct": 4.666666666666667,
+ "edge_rougeL_on_kept": 0.6481579363126351,
+ "edge_rougeL_on_sent": 0.408273066841401,
+ "cloud_rougeL_on_sent": 0.5101459082985104,
+ "gate_open_test_pct": 44.666666666666664,
+ "phi_note": "PHI_conf from phi/phi_conf.csv (test: test_surrogate)",
+ "feature_means_test": {
+  "length": 38.33,
+  "vocab_terms": 7.34,
+  "negations": 3.13
+ }
+}

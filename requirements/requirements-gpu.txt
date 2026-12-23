@@ -1,0 +1,12 @@
+# Task 1 fine-tuning on Kaggle (Table 5), Python 3.13.
+# transformers and peft are the versions recorded in the run logs and in the adapter files.
+# torch, accelerate and bitsandbytes came from the Kaggle GPU image (December 2026); their versions were not logged.
+transformers==5.20.2
+peft==0.21.2
+accelerate
+bitsandbytes
+datasets
+sentencepiece
+sacremoses
+protobuf
+pandas

@@ -1,0 +1,907 @@
+report_id,run,prediction
+1,1,There is no evidence of acute cardiopulmonary disease.
+8,1,No acute cardiopulmonary disease.
+10,1,1. No acute cardiopulmonary process.
+11,1,No acute cardiopulmonary findings.
+22,1,No acute cardiopulmonary abnormality.
+24,1,1. No acute cardiopulmonary abnormality.
+37,1,Right mid lung focal atelectasis.
+42,1,No acute cardiopulmonary abnormalities.
+90,1,No evidence of active disease.
+91,1,1. Moderate-sized right pneumothorax.
+99,1,No acute cardiopulmonary abnormality.
+105,1,No acute cardiopulmonary findings.
+152,1,No acute findings
+154,1,No acute cardiopulmonary disease.
+166,1,1. No evidence of active disease.
+172,1,1. Age-indeterminate wedge XXXX of the upper lumbar vertebral body. 2. Elevated right hemidiaphragm.
+186,1,No acute cardiopulmonary abnormalities. No evidence of ingested radiodense foreign bodies.
+200,1,1. No evidence of active disease.
+206,1,1. Chest. The appearance of the lingula mass is unchanged since XXXX. The ill-defined opacity in the right lung may represent superimposed infection or atelectasis. 2. Pelvis and left hip. Impacted and rotated fracture through the neck of the femur on the left. 3. Femur. Negative. 4. Left knee. Negative.
+233,1,"1. Small focal right basilar opacity with associated focal posterior right hemidiaphragm elevation and obscured right costophrenic XXXX, findings most compatible with small right pleural effusion and/or focal right basilar atelectasis. 2. XXXX left basilar opacity, most compatible with atelectasis."
+255,1,Negative for acute cardiopulmonary disease.
+266,1,1. No acute pulmonary abnormality. 2. Mild cardiomegaly.
+278,1,Negative for acute cardiopulmonary disease.
+294,1,No acute disease.
+302,1,No acute findings
+337,1,"Minimal XXXX opacities at the posterior sulci, XXXX atelectasis."
+355,1,XXXX change. Hypoinflation with chronic interstitial pattern and upper lobe bullae.
+368,1,No acute cardiopulmonary findings.
+415,1,No acute disease.
+417,1,No acute cardiopulmonary abnormality.
+431,1,No acute cardiopulmonary disease.
+455,1,No acute cardiopulmonary abnormality. Stable appearance of the chest.
+457,1,"1. Round density within the anterior segment of the right upper lobe. Recommend XXXX for further evaluation. 2. Prominent interstitial opacities, XXXX represent fibrosis."
+469,1,No acute cardiopulmonary disease.
+493,1,No acute cardiopulmonary disease.
+514,1,No acute cardiopulmonary findings.
+529,1,No acute cardiopulmonary abnormality.
+536,1,1. No acute radiographic cardiopulmonary process.
+563,1,1. No evidence of acute thoracic XXXX. 2. No displaced rib fractures on this chest examination. 3. Partially visualized ORIF XXXX involving the left proximal humerus.
+567,1,"Minimal right middle lobe atelectasis. Otherwise, no acute cardiopulmonary abnormality."
+577,1,No evidence of acute cardiopulmonary process.
+578,1,No acute cardiopulmonary abnormality.
+582,1,No acute cardiopulmonary findings.
+605,1,Small left upper lobe infiltrate.
+609,1,1. No acute cardiopulmonary abnormality.
+611,1,1. No acute intrathoracic abnormality.
+645,1,No acute cardiopulmonary abnormality.
+647,1,1. Right basilar airspace disease. 2. Mildly prominent pulmonary XXXX.
+657,1,No acute cardiopulmonary disease.
+674,1,Low lung volumes without acute cardiopulmonary disease.
+685,1,No acute cardiopulmonary abnormalities.
+710,1,Stable chest with no acute cardiopulmonary disease.
+725,1,No acute cardiopulmonary abnormality.
+737,1,No acute cardiopulmonary abnormality identified.
+762,1,1. No evidence of active disease.
+776,1,"1. Prominent coarse interstitial markings, with more focal streaky bibasilar opacities, XXXX atelectasis."
+805,1,No evidence of active disease.
+833,1,1. No evidence of active disease.
+837,1,No acute cardiopulmonary process.
+839,1,Normal chest.
+845,1,Minimal subsegmental atelectasis.
+846,1,No evidence of active disease.
+859,1,1. No acute radiographic cardiopulmonary process.
+906,1,"Cardiomegaly, no acute findings"
+908,1,No acute cardiopulmonary disease
+926,1,No acute cardiopulmonary disease.
+932,1,No acute cardiopulmonary abnormality.
+938,1,No acute cardiopulmonary process.
+953,1,Stable cardiomegaly and chronic lung changes. No acute abnormality.
+983,1,1. No acute cardiopulmonary disease. 2. Bronchiectasis.
+984,1,"Low lung volumes with scattered XXXX opacities in the bilateral lung bases, XXXX atelectasis."
+988,1,No acute abnormality.
+1017,1,"1. Basilar focal atelectasis in the lingula. 2. Otherwise, clear lungs."
+1034,1,No active disease.
+1069,1,Emphysema without acute abnormality identified.
+1102,1,"Cardiomegaly with probable mild interstitial edema and bilateral pleural effusions, right greater than left."
+1119,1,No acute cardiopulmonary abnormality.
+1126,1,1. No acute cardiopulmonary abnormality. 2. Stable appearance of the thoracic aorta. 3. Osteopenia with mild age-indeterminate XXXX vertebral body deformity.
+1135,1,No XXXX acute findings.
+1149,1,No acute cardiopulmonary abnormality.
+1170,1,No acute cardiopulmonary abnormality.
+1171,1,Low lung volumes with right basilar airspace disease.
+1191,1,No acute cardiopulmonary abnormality identified.
+1203,1,1. Patchy opacity in the left upper lobe. Possibility of tuberculosis should be excluded.
+1225,1,No acute cardiopulmonary abnormality.
+1253,1,1. No evidence of active disease.
+1262,1,1. Pneumothorax. 2. Low lung volumes.
+1267,1,No acute cardiopulmonary abnormality.
+1290,1,No acute cardiopulmonary disease.
+1302,1,Clear lungs.
+1306,1,No evidence of acute cardiopulmonary process.
+1308,1,No acute cardiopulmonary process.
+1335,1,1. No acute pulmonary disease.
+1339,1,Small right-sided pneumothorax only visible on the left lateral decubitus film. Left lung is clear.
+1341,1,No acute cardiopulmonary abnormality.
+1349,1,1. No evidence of active disease.
+1356,1,No acute cardiopulmonary abnormality.
+1367,1,No acute cardiopulmonary findings.
+1372,1,1. Mild prominence of the mediastinum. This may be secondary to lymphadenopathy related to the patient's known Hodgkin's lymphoma. 2. Bibasilar interstitial opacities. These may be secondary to atypical infectious process or lymphatic dissemination of Hodgkin's lymphoma.
+1374,1,No acute cardiopulmonary process.
+1393,1,1. No evidence of active disease.
+1398,1,No acute cardiopulmonary abnormality.
+1402,1,No evidence of acute cardiopulmonary process.
+1408,1,1. No acute cardiopulmonary abnormality.
+1436,1,1. Hyperinflation with air trapping versus inspiratory XXXX. 2. Right apical opacity may represent infiltrate or scarring. 3. Right costovertebral XXXX nodular density may represent pleural nodule or vascular structure on end. Chest CT with contrast may be helpful for further evaluation.
+1445,1,1. Left basilar airspace disease with associated pleural effusions. 2. Interval removal of right chest tube with increased elevation of right hemidiaphragm and XXXX right basilar atelectasis.
+1462,1,No acute cardiopulmonary abnormality.
+1473,1,1. No acute cardiopulmonary process.
+1481,1,No acute cardiopulmonary abnormality.
+1483,1,1. No evidence of active disease.
+1514,1,1. No acute cardiopulmonary abnormality.
+1519,1,"Low lung volumes with asymmetric elevation of the right hemidiaphragm, of uncertain chronicity. No acute cardiopulmonary abnormalities."
+1527,1,1. Emphysematous change without acute cardiopulmonary abnormality.
+1537,1,1. No acute cardiopulmonary process.
+1540,1,No acute cardiopulmonary findings.
+1548,1,No acute cardiopulmonary abnormality.
+1569,1,No acute pulmonary disease.
+1571,1,1. Left midlung mass. The appearance suggests a primary pulmonary malignancy. 2. Left pleural effusion. 3. Air-fluid level behind the heart. This is most XXXX a hiatal hernia. 4. Right lung XXXX atelectasis.
+1581,1,"2 right upper lobe nodules, the largest measuring approximately 12 mm. Recommend comparison with prior images to document stability. If prior images are not available, consider XXXX scan for further characterization."
+1599,1,No evidence of active cardiopulmonary disease.
+1607,1,No acute cardiopulmonary abnormality.
+1624,1,Cardiomegaly without findings of acute pulmonary edema
+1652,1,No acute cardiopulmonary abnormalities. No fractures visualized.
+1665,1,1. No acute cardiopulmonary abnormalities.
+1667,1,1. No acute cardiopulmonary disease. 2. Irregularity of the 7th posterior right rib with underlying pleural thickening.
+1670,1,No active disease.
+1675,1,XXXX change. Hypoinflation with no visible active cardiopulmonary disease.
+1676,1,"Emphysematous changes with right upper lobe nodular densities, XXXX granulomas."
+1711,1,No acute findings
+1715,1,No acute findings
+1717,1,No acute process.
+1718,1,Non-specific increased interstitial opacities. Consider atypical infection or edema.
+1719,1,No acute cardiopulmonary abnormality.
+1724,1,Emphysema without superimposed focal airspace disease.
+1731,1,No acute cardiopulmonary abnormality..
+1740,1,"1. Right upper lobe pneumonia. 2. Chronic right basilar airspace disease, possibly scarring."
+1748,1,No acute cardiopulmonary findings.
+1768,1,No acute cardiopulmonary abnormality.
+1793,1,No acute cardiopulmonary abnormality.
+1794,1,No acute cardiopulmonary process.
+1797,1,No acute cardiopulmonary abnormality.
+1800,1,Hyperexpanded but clear lungs.
+1802,1,No acute cardiopulmonary finding.
+1811,1,There is mild cardiomegaly without heart failure.
+1816,1,1. No acute cardiopulmonary disease.
+1852,1,Negative for acute cardiopulmonary disease.
+1856,1,No acute cardiopulmonary findings.
+1863,1,1. Low volume study without definite acute process. 2. Mild cardiomegaly.
+1865,1,No acute abnormality.
+1879,1,"No acute cardiopulmonary findings. Specifically, no radiographic evidence of active tuberculosis."
+1880,1,1. No acute cardiopulmonary disease. 2. 8mm nodule within the left lateral midlung. Recommend comparison with prior images to document stability. If prior images are not available than further evaluation with CT chest is recommended.
+1884,1,1. No evidence of active disease.
+1894,1,No acute disease.
+1895,1,No acute cardiopulmonary abnormality.
+1913,1,No acute cardiopulmonary finding.
+1914,1,"Diffuse bilateral interstitial opacities, XXXX infectious pneumonia."
+1934,1,No acute cardiopulmonary disease.
+1937,1,1. No evidence of active disease.
+1946,1,No acute abnormality.
+1947,1,No acute findings
+1962,1,No acute cardiopulmonary abnormality.
+1968,1,No acute cardiopulmonary abnormality.
+1981,1,No acute cardiopulmonary abnormality.
+1985,1,1. No acute pulmonary disease.
+2020,1,No acute cardiopulmonary process.
+2058,1,No acute disease.
+2070,1,1. No acute radiographic cardiopulmonary process.
+2096,1,No acute cardiopulmonary process.
+2098,1,No acute cardiopulmonary findings.
+2130,1,"1. Cardiomegaly with interstitial pulmonary edema. 2. Multiple pulmonary nodules, most compatible with metastatic disease. 3. Small posterior pleural effusion."
+2138,1,1. No acute cardiopulmonary abnormality. 2. Focal opacity in the left midlung overlying the 9th posterior rib XXXX represents healing rib callus.
+2140,1,No acute pulmonary disease.
+2145,1,No acute cardiopulmonary disease.
+2169,1,"1. No evidence of active disease. 2. Emphysema and large rounded lucency in the right upper lung, XXXX large emphysematous XXXX."
+2199,1,Stable bronchiectasis with patchy opacities consistent with infection.
+2214,1,1. No acute cardiopulmonary process.
+2227,1,"Increasing basilar interstitial reticular opacity, subsegmental atelectasis versus interstitial edema or infiltrate."
+2254,1,Clear lungs. No acute cardiopulmonary abnormality. .
+2256,1,1. No acute pulmonary disease.
+2291,1,No acute abnormality.
+2298,1,No acute cardiopulmonary abnormality.
+2304,1,No acute cardiopulmonary findings.
+2336,1,Hyperinflation without acute pulmonary disease.
+2357,1,No acute cardiopulmonary findings.
+2371,1,No acute cardiopulmonary abnormality.
+2387,1,1. No evidence of active disease.
+2393,1,1. No acute cardiopulmonary process. 2. Emphysematous changes.
+2395,1,No acute cardiopulmonary abnormalities.
+2406,1,No active disease.
+2439,1,No acute disease.
+2451,1,1. Chest. No acute cardiopulmonary findings. 2. Right knee. Severe degenerative joint disease.
+2456,1,1. No acute cardiopulmonary abnormality. 2. Age-indeterminate XXXX deformity of T12 and L1. 3. Incomplete evaluation of right shoulder.
+2467,1,"1. Several small, round opacities in the right upper lobe, some of which are lucent. These findings are most suggestive of pneumothorax. 2. No acute cardiopulmonary abnormality."
+2485,1,"Bibasilar airspace disease and bilateral pleural effusions, left greater than right."
+2524,1,No acute findings.
+2532,1,"Cardiomegaly and interstitial opacities, XXXX edema."
+2545,1,No acute cardiopulmonary disease.
+2555,1,No acute abnormality.
+2572,1,No evidence of metastatic disease to the chest.
+2575,1,Clear lungs. No acute cardiopulmonary abnormality. .
+2585,1,Right middle lobe airspace disease.
+2587,1,1. No acute cardiopulmonary process. 2. Right chest XXXX tip low SVC. 3. XXXX deformity at the thoracolumbar junction with an acute kyphosis.
+2591,1,No acute cardiopulmonary process.
+2633,1,"2.1 x 2 cm nodular density in the anterior costophrenic XXXX on the lateral view, XXXX present but more nodular in appearance on this examination. Recommend comparison with prior images. If prior images are not available, suggest further evaluation with XXXX scan."
+2665,1,No acute cardiopulmonary process.
+2685,1,No acute disease.
+2700,1,No acute preoperative findings.
+2748,1,No evidence of active disease.
+2758,1,"No acute or active cardiac, pulmonary or pleural disease."
+2761,1,"1. Interval development of patchy airspace opacities within the right upper lobe, concerning for pneumonia. Recommend clinical correlation. 2. Stable mild chronic interstitial opacities, possibly reflecting pulmonary fibrosis."
+2768,1,1. No acute pulmonary disease.
+2802,1,Hyperexpanded but clear lungs.
+2817,1,1. No acute cardiopulmonary abnormality. 2. Scarring or thickening at the right mid lung base.
+2818,1,"1. Increased left upper lobe opacity, which may represent scarring or atelectasis. 2. Emphysematous changes."
+2819,1,No active disease.
+2827,1,1. Right-sided pneumothorax with 10 mm maximal thickness. 2. Right lower lobe parenchymal density XXXX representing hemorrhage. 3. Probable lateral right 8th rib fracture.
+2870,1,No evidence of acute cardiopulmonary process.
+2903,1,No acute cardiopulmonary findings.
+2918,1,No acute cardiopulmonary disease.
+2928,1,"1. No acute cardiopulmonary abnormalities. 2. Large hiatal hernia, unchanged from prior."
+2930,1,No acute cardiopulmonary abnormality.
+2952,1,No acute cardiopulmonary findings.
+2963,1,1. No acute cardiopulmonary process.
+2969,1,1. Emphysema. 2. No acute cardiopulmonary abnormality.
+2976,1,No acute cardiopulmonary process.
+3006,1,1. Cardiomegaly. 2. No evidence of active disease.
+3010,1,No acute cardiopulmonary abnormality.
+3018,1,No acute cardiopulmonary findings.
+3028,1,No evidence of acute cardiopulmonary process.
+3032,1,No active disease.
+3042,1,1. No interval change in XXXX position of stable appearing bipolar dual-XXXX cardiac pacemaker overlying the left hemithorax. 2. No acute cardiopulmonary abnormality.
+3043,1,No acute disease.
+3044,1,No evidence of acute cardiopulmonary process.
+3056,1,1. Right lower lobe airspace disease with associated right pleural effusion. 2. Obscured right lateral heart XXXX.
+3072,1,"1. No acute cardiopulmonary abnormalities. 2. Extensive bilateral bronchiectasis, cystic changes, and scarring, as would be expected in a patient with cystic fibrosis."
+3094,1,No acute cardiopulmonary abnormality.
+3097,1,No acute cardiopulmonary disease.
+3117,1,No acute cardiopulmonary findings.
+3125,1,No acute cardiopulmonary abnormality.
+3137,1,No acute cardiopulmonary abnormality.
+3139,1,No acute cardiopulmonary abnormality.
+3142,1,Stable mild cardiomegaly without acute pulmonary abnormality.
+3143,1,1. No acute pulmonary disease.
+3146,1,No acute cardiopulmonary process.
+3154,1,"1. Limited evaluation of the lungs, with chronic changes similar to the prior study from XXXX."
+3168,1,No acute cardiopulmonary abnormality.
+3175,1,No acute cardiopulmonary abnormality.
+3186,1,No acute cardiopulmonary abnormality.
+3212,1,Negative for acute cardiopulmonary abnormality.
+3214,1,"1. Marked interval increase in heart size with XXXX XXXX configuration, compatible with pericardial effusion. 2. Small right pleural effusion."
+3218,1,1. No acute pulmonary disease.
+3231,1,1. No acute pulmonary abnormality. 2. Stable tortuosity of the descending thoracic aorta. 3. Right paratracheal thickening and bilateral hilar enlargement corresponding to lymphadenopathy and XXXX pulmonary arterial enlargement visualized on XXXX chest in XXXX.
+3266,1,No acute cardiopulmonary findings.
+3270,1,Clear lungs. No acute cardiopulmonary abnormality. .
+3282,1,"Low lung volumes bilaterally, otherwise grossly clear."
+3289,1,No acute cardiopulmonary abnormality.
+3297,1,No acute disease.
+3302,1,No acute disease.
+3321,1,1. No acute pulmonary disease.
+3343,1,1. No acute cardiopulmonary process.
+3390,1,No evidence of active disease.
+3394,1,No acute process.
+3423,1,No acute cardiopulmonary process.
+3428,1,No acute cardiopulmonary abnormality.
+3445,1,No acute cardiopulmonary abnormality.
+3449,1,No evidence of acute thoracic XXXX.
+3462,1,1. No acute disease. 2. Small retrocardiac density may be secondary to hiatal hernia.
+3508,1,No acute disease. Stable bilateral pleural effusions.
+3521,1,No evidence of acute cardiopulmonary process.
+3523,1,No active disease.
+3536,1,"1. Cardiomegaly without heart failure. 2. Right lower lobe airspace disease, atelectasis versus infiltrate. 3. Small amount of XXXX right pleural effusion."
+3545,1,"Mildly worsening XXXX opacities in the lung bases, XXXX due at XXXX to increased atelectasis and/or infiltrate."
+3550,1,No acute cardiopulmonary abnormality.
+3588,1,1. No acute pulmonary disease.
+3617,1,No acute cardiopulmonary disease.
+3639,1,No acute cardiopulmonary abnormalities.
+3648,1,No acute cardiopulmonary finding.
+3652,1,No acute cardiopulmonary abnormality.
+3655,1,"1. No acute cardiopulmonary abnormality. 2. Stable right upper lobe nodule, XXXX granuloma."
+3664,1,No acute radiographic cardiopulmonary process.
+3728,1,No evidence of acute thoracic XXXX.
+3741,1,No active disease.
+3745,1,No acute cardiopulmonary findings.
+3746,1,No acute cardiopulmonary abnormality.
+3772,1,1. No evidence of active disease.
+3775,1,No acute cardiopulmonary process.
+3797,1,1. Left lower lobe airspace disease with atelectasis.
+3807,1,No acute abnormality. No evidence of metastatic disease.
+3814,1,No acute findings. Please note that fractures may not be demonstrated and consider additional imaging as clinically warranted.
+3821,1,No acute cardiopulmonary abnormality.
+3827,1,No acute cardiopulmonary process.
+3869,1,No acute cardiopulmonary abnormality.
+3882,1,Question left basilar atelectasis versus infiltrate.
+3893,1,Low lung volumes without acute cardiopulmonary abnormality.
+3905,1,Stable cardiomegaly without acute cardiopulmonary abnormality.
+3942,1,1. No acute cardiopulmonary abnormality. 2. Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis.
+3947,1,1. No evidence of active disease.
+3948,1,1. No acute cardiopulmonary process.
+3964,1,Emphysema without acute disease.
+3969,1,1. Hyperexpanded lungs suggesting emphysema. 2. No evidence of acute disease.
+3979,1,No acute cardiopulmonary abnormality.
+3988,1,1. Left midlung and basilar airspace disease. 2. Elevated left hemidiaphragm.
+1,2,There is no evidence of acute cardiopulmonary disease.
+8,2,No acute cardiopulmonary disease.
+10,2,1. No acute cardiopulmonary process.
+11,2,No acute cardiopulmonary findings.
+22,2,No acute cardiopulmonary abnormality.
+24,2,1. No acute cardiopulmonary abnormality.
+37,2,Right mid lung focal atelectasis. No other acute disease.
+42,2,No acute cardiopulmonary abnormalities.
+90,2,No evidence of active disease.
+91,2,1. Moderate right pneumothorax.
+99,2,No acute cardiopulmonary abnormality.
+105,2,No acute cardiopulmonary findings.
+152,2,No acute findings
+154,2,Normal chest.
+166,2,1. No evidence of active disease.
+172,2,1. Age indeterminate wedge XXXX of the upper lumbar vertebral body. 2. Elevated right hemidiaphragm.
+186,2,No acute cardiopulmonary abnormalities. No evidence of ingested radiodense foreign bodies.
+200,2,1. No evidence of active disease.
+206,2,"Chest 1. There is a 2.6 cm diameter masslike density over the lingula, partially obscuring the left cardiac XXXX. The appearance XXXX subpulmonary mass. Recommend CT chest with contrast. 2. There may be ill-defined opacity in the right mid and lower lung zone. This could be due to infection or atelectasis. 3. Borderline enlarged heart. 4. Dilated and tortuous aorta. Pel"
+233,2,"1. Small focal right basilar opacity with elevation of the right hemidiaphragm, findings most compatible with small right pleural effusion. 2. XXXX left basilar opacities, most compatible with atelectasis."
+255,2,Negative for acute cardiopulmonary disease.
+266,2,1. No acute pulmonary abnormality. 2. Mild cardiomegaly.
+278,2,Negative for acute cardiopulmonary disease.
+294,2,No acute disease.
+302,2,No acute findings
+337,2,"Minimal XXXX opacities at the posterior sulci, XXXX atelectasis."
+355,2,XXXX change. Hypoinflation with chronic interstitial pattern and upper lobe bullae.
+368,2,No acute cardiopulmonary findings.
+415,2,No acute disease.
+417,2,No acute cardiopulmonary abnormality.
+431,2,No acute cardiopulmonary disease.
+455,2,No acute cardiopulmonary abnormality. Stable appearance of the chest.
+457,2,"1. Round density within the anterior segment of the right upper lobe. Recommend comparison with prior images to document stability. If prior images are not available, consider XXXX scan. 2. Prominent interstitial opacities which may represent changes associated with fibrosis."
+469,2,No acute cardiopulmonary disease.
+493,2,No acute cardiopulmonary disease.
+514,2,No acute cardiopulmonary findings.
+529,2,No acute cardiopulmonary abnormality.
+536,2,1. No acute radiographic cardiopulmonary process.
+563,2,No evidence of acute thoracic XXXX.
+567,2,Minimal right middle lobe atelectasis. No acute cardiopulmonary abnormality.
+577,2,No evidence of acute cardiopulmonary process.
+578,2,No acute cardiopulmonary abnormality.
+582,2,No acute cardiopulmonary findings.
+605,2,Small nodular opacity left upper lobe may represent early infiltrate.
+609,2,1. No acute cardiopulmonary abnormality.
+611,2,1. No acute intrathoracic abnormality.
+645,2,No acute cardiopulmonary abnormality.
+647,2,Right basilar airspace disease.
+657,2,No acute cardiopulmonary disease.
+674,2,Low lung volumes without acute cardiopulmonary disease.
+685,2,No acute cardiopulmonary abnormalities.
+710,2,Stable chest with no acute cardiopulmonary disease.
+725,2,No acute cardiopulmonary abnormality.
+737,2,No acute cardiopulmonary abnormality identified.
+762,2,1. No evidence of active disease.
+776,2,"1. Prominent coarse interstitial markings throughout the lungs, with more focal streaky bibasilar opacities, XXXX atelectasis."
+805,2,No evidence of active disease.
+833,2,1. No evidence of active disease.
+837,2,No acute cardiopulmonary abnormality.
+839,2,Normal chest.
+845,2,Minimal subsegmental atelectasis.
+846,2,No evidence of active disease.
+859,2,1. No acute radiographic cardiopulmonary process.
+906,2,No acute findings
+908,2,No acute cardiopulmonary disease
+926,2,Normal chest.
+932,2,No acute cardiopulmonary abnormality.
+938,2,Normal chest.
+953,2,Stable cardiomegaly. No acute abnormality.
+983,2,1. No acute cardiopulmonary process. 2. Bronchiectasis.
+984,2,"Low lung volumes with scattered XXXX opacities in the bilateral lung bases, XXXX atelectasis."
+988,2,No acute abnormality.
+1017,2,"1. Basilar focal atelectasis in the lingula. Otherwise, clear lungs."
+1034,2,No active disease.
+1069,2,1. Emphysema. 2. No acute abnormality.
+1102,2,"Cardiomegaly with probable mild interstitial edema and bilateral pleural effusions. Bibasilar airspace disease right greater than left may be due to atelectasis, differential diagnosis includes infection and aspiration."
+1119,2,No acute cardiopulmonary finding.
+1126,2,1. No acute cardiopulmonary abnormality. 2. Stable appearance of the thoracic aorta. 3. Scattered right basilar subsegmental atelectasis.
+1135,2,No XXXX acute findings.
+1149,2,No acute cardiopulmonary abnormality.
+1170,2,No acute cardiopulmonary abnormality.
+1171,2,Low lung volumes with right basilar airspace disease.
+1191,2,No acute cardiopulmonary abnormality identified.
+1203,2,1. Patchy opacity in the left upper lobe. Possibility of tuberculosis should be excluded.
+1225,2,No acute cardiopulmonary abnormality.
+1253,2,1. No evidence of active disease.
+1262,2,1. Pneumothorax. 2. Low lung volumes.
+1267,2,No acute cardiopulmonary abnormality.
+1290,2,No acute cardiopulmonary disease.
+1302,2,Clear lungs.
+1306,2,No evidence of acute cardiopulmonary process.
+1308,2,No acute cardiopulmonary process.
+1335,2,1. No acute pulmonary disease.
+1339,2,Small right-sided pneumothorax only visible on the left lateral decubitus film. Left lung is clear.
+1341,2,No acute cardiopulmonary abnormality.
+1349,2,1. No evidence of active disease.
+1356,2,No acute cardiopulmonary abnormality.
+1367,2,No acute cardiopulmonary findings.
+1372,2,"1. Bibasilar interstitial pulmonary opacities. 2. Mild mediastinal prominence, possibly reactive adenopathy. Correlation with patient's known Hodgkin's lymphoma is recommended."
+1374,2,No acute cardiopulmonary process.
+1393,2,1. No evidence of active disease.
+1398,2,No acute cardiopulmonary abnormality.
+1402,2,No evidence of acute cardiopulmonary process.
+1408,2,1. No acute cardiopulmonary abnormality.
+1436,2,"1. Hyperinflation with air trapping versus inspiratory XXXX. 2. Right apical opacity, may represent scarring or focal atelectasis. 3. Right mediastinal nodular density, XXXX represents a vascular structure. If further imaging is desired, CT of the chest with contrast is recommended."
+1445,2,1. Left basilar airspace disease and small bilateral pleural effusions. 2. Interval removal of right chest tube with increased elevation of right hemidiaphragm and XXXX right basilar atelectasis.
+1462,2,No acute cardiopulmonary abnormality.
+1473,2,1. No acute cardiopulmonary process.
+1481,2,No acute cardiopulmonary abnormality.
+1483,2,1. No evidence of active disease.
+1514,2,1. No acute cardiopulmonary abnormality. 2. XXXX subsegmental atelectasis or scar in the left XXXX.
+1519,2,"Low lung volumes with asymmetric elevation of the right hemidiaphragm, of uncertain chronicity. No acute cardiopulmonary abnormalities."
+1527,2,Emphysematous change without acute cardiopulmonary abnormality.
+1537,2,1. No acute cardiopulmonary process.
+1540,2,No acute cardiopulmonary findings.
+1548,2,No acute cardiopulmonary abnormality.
+1569,2,No acute pulmonary disease.
+1571,2,1. Left midlung mass. The appearance XXXX that of a primary lung cancer. 2. Left pleural effusion. 3. Air-fluid level behind the heart. This is probably due to hiatal hernia. 4. XXXX right lung atelectasis.
+1581,2,"2 right upper lobe lung nodules, the largest measuring approximately 12 mm. Recommend comparison with prior images to determine chronicity or, if none are available, further evaluation with XXXX."
+1599,2,No evidence of active cardiopulmonary disease.
+1607,2,No acute cardiopulmonary abnormality.
+1624,2,Cardiomegaly without acute findings
+1652,2,No acute cardiopulmonary abnormalities. No fractures visualized.
+1665,2,1. No acute cardiopulmonary abnormalities.
+1667,2,No acute cardiopulmonary disease.
+1670,2,No active disease.
+1675,2,XXXX change. Hypoinflation with no visible active cardiopulmonary disease.
+1676,2,"Emphysematous changes with right upper lobe nodular densities, XXXX lung nodules."
+1711,2,No acute findings
+1715,2,No acute findings
+1717,2,No acute process.
+1718,2,Non-specific increased interstitial opacities. Consider atypical infection or edema.
+1719,2,No acute cardiopulmonary abnormality.
+1724,2,Emphysema. No focal airspace consolidation.
+1731,2,No acute cardiopulmonary abnormality..
+1740,2,"1. Right mid lung opacity radiating from the hilum to the pleura. This may represent a large pericardial mass or an adjacent mass. CT of the chest is recommended for further evaluation. 2. Chronic right base airspace disease, possibly due to scarring."
+1748,2,No acute cardiopulmonary findings.
+1768,2,No acute cardiopulmonary abnormality.
+1793,2,No acute cardiopulmonary abnormality.
+1794,2,No acute cardiopulmonary process.
+1797,2,No acute cardiopulmonary abnormality.
+1800,2,Hyperexpanded but clear lungs.
+1802,2,No acute cardiopulmonary finding.
+1811,2,There is mild cardiomegaly without acute cardiopulmonary findings.
+1816,2,1. No acute cardiopulmonary disease.
+1852,2,No acute cardiopulmonary disease.
+1856,2,No acute cardiopulmonary findings.
+1863,2,Mild cardiomegaly without failure.
+1865,2,No acute abnormality.
+1879,2,"No acute cardiopulmonary findings. Specifically, no radiographic evidence of active tuberculosis."
+1880,2,"1. No acute cardiopulmonary disease. 2. 8mm nodule within the left lateral midlung partially overlying the posterior left 7th rib. Recommend comparison with prior images to document stability. If prior images are not available, consider nonemergent XXXX chest for further characterization."
+1884,2,1. No evidence of active disease.
+1894,2,No acute disease.
+1895,2,No acute cardiopulmonary abnormality.
+1913,2,No acute cardiopulmonary finding.
+1914,2,"Diffuse bilateral interstitial opacities, XXXX infectious or inflammatory process."
+1934,2,No acute cardiopulmonary disease.
+1937,2,1. No evidence of active disease.
+1946,2,"No acute or active cardiac, pulmonary or pleural disease."
+1947,2,No acute findings
+1962,2,No acute cardiopulmonary abnormality.
+1968,2,1. No acute cardiopulmonary abnormalities. 2. Nondiagnostic lateral view.
+1981,2,No acute cardiopulmonary abnormality.
+1985,2,1. No acute pulmonary disease.
+2020,2,No acute cardiopulmonary process.
+2058,2,No acute disease.
+2070,2,1. No acute radiographic cardiopulmonary process.
+2096,2,No acute cardiopulmonary process.
+2098,2,No acute cardiopulmonary findings.
+2130,2,"1. Cardiomegaly with interstitial pulmonary edema. 2. Multiple pulmonary nodules, the largest measuring 17 mm, projecting over the left lung base. The appearance XXXX subcentimeter nodules. XXXX pulmonary metastases are favored. If clinically indicated, XXXX scan would be helpful for further characterization. 3. Small bilateral pleural effusions."
+2138,2,1. No acute cardiopulmonary abnormality. 2. Focal opacity in the left midlung overlying the 9th posterior rib XXXX represents healing rib callus.
+2140,2,No acute pulmonary disease.
+2145,2,No acute cardiopulmonary disease.
+2169,2,"1. No acute cardiopulmonary findings. 2. Large right upper lobe emphysematous bulla. 3. Scattered apical opacities, XXXX scarring."
+2199,2,Stable bronchiectasis with patchy airspace disease.
+2214,2,1. No acute cardiopulmonary process.
+2227,2,"Increasing basilar interstitial reticular opacity, subsegmental atelectasis versus interstitial edema or infiltrate."
+2254,2,Clear lungs. No acute cardiopulmonary abnormality.
+2256,2,1. No acute pulmonary disease.
+2291,2,No acute abnormality.
+2298,2,No acute cardiopulmonary abnormality.
+2304,2,No acute cardiopulmonary findings.
+2336,2,Hyperinflation without acute pulmonary disease.
+2357,2,No acute cardiopulmonary findings.
+2371,2,No acute cardiopulmonary abnormality.
+2387,2,1. No acute cardiopulmonary abnormality. 2. Moderate degenerative changes along the thoracic spine.
+2393,2,Hyperexpanded but clear lungs.
+2395,2,No acute cardiopulmonary abnormalities.
+2406,2,No active disease.
+2439,2,No acute disease.
+2451,2,Chest. No acute cardiopulmonary findings. Right knee. 1. Severe degenerative joint disease. 2. No acute bony abnormality.
+2456,2,"1. No acute abnormality of the chest. 2. Mild cardiomegaly. 3. Fracture of right proximal humerus, incompletely evaluated."
+2467,2,"1. Small round opacities in the right upper lobe, some of which are lucent, XXXX represent small air spaces. 2. No acute cardiopulmonary abnormality."
+2485,2,"1. Bilateral lower lobe airspace disease, left greater than right. 2. Small to moderate bilateral pleural effusions, left greater than right."
+2524,2,No acute process.
+2532,2,Cardiomegaly with probable interlobar pleural thickening and central interstitial opacities XXXX subsegmental atelectasis and/or mild interstitial edema.
+2545,2,No acute cardiopulmonary disease.
+2555,2,No acute abnormality.
+2572,2,No evidence of active cardiopulmonary disease or pulmonary metastases.
+2575,2,Clear lungs. No acute cardiopulmonary abnormality. .
+2585,2,Right middle lobe airspace disease.
+2587,2,1. Right chest XXXX tip low SVC. No acute cardiopulmonary findings.
+2591,2,No acute cardiopulmonary process.
+2633,2,1. Increased appearance of nodularity of the 2.1 x 2 cm mass in the anterior costophrenic XXXX on the lateral view. This may be secondary to superimposed blood vessels or a true increase in nodularity. Comparison with outside prior studies would be helpful.
+2665,2,No acute cardiopulmonary process.
+2685,2,No acute disease.
+2700,2,No acute preoperative findings.
+2748,2,No evidence of active disease.
+2758,2,"No acute or active cardiac, pulmonary or pleural disease."
+2761,2,"1. Interval development of patchy right upper lobe airspace opacities, concerning for pneumonia. 2. Stable mild chronic interstitial opacities, possibly reflecting pulmonary fibrosis."
+2768,2,1. No acute pulmonary disease.
+2802,2,Hyperexpanded but clear lungs.
+2817,2,1. No acute cardiopulmonary abnormality. 2. XXXX right mid lung pleural thickening or small pleural effusion.
+2818,2,1. Increased left upper lobe opacity could be due to atelectasis or infiltrate. 2. Emphysema.
+2819,2,No active disease.
+2827,2,1. Right-sided pneumothorax with 10 mm maximal thickness. 2. Right lower lobe parenchymal density XXXX representing hemorrhage. 3. Probable lateral right 8th rib fracture.
+2870,2,No evidence of acute cardiopulmonary process.
+2903,2,No acute cardiopulmonary findings.
+2918,2,Normal chest.
+2928,2,"1. No acute cardiopulmonary abnormalities. 2. Large hiatal hernia, unchanged from prior."
+2930,2,No acute cardiopulmonary abnormality.
+2952,2,No acute cardiopulmonary findings.
+2963,2,1. No acute cardiopulmonary process.
+2969,2,1. Moderate severe emphysema. 2. No acute cardiopulmonary abnormality.
+2976,2,Hyperexpanded but clear lungs.
+3006,2,1. Cardiomegaly. 2. No evidence of active disease.
+3010,2,No acute cardiopulmonary abnormality.
+3018,2,No acute cardiopulmonary findings.
+3028,2,No evidence of acute cardiopulmonary process.
+3032,2,No active disease.
+3042,2,1. No interval change in XXXX position of stable appearing bipolar dual-XXXX cardiac pacemaker overlying the left hemithorax. 2. No acute cardiopulmonary abnormality.
+3043,2,No acute disease.
+3044,2,No evidence of acute cardiopulmonary process.
+3056,2,1. Right lower lobe airspace opacity and right pleural effusion. The differential diagnosis includes pneumonia and pulmonary contusion.
+3072,2,"1. No acute cardiopulmonary abnormalities. 2. Extensive bilateral bronchiectasis, cystic changes, and scarring, XXXX related to the patient's cystic fibrosis."
+3094,2,No acute cardiopulmonary abnormality.
+3097,2,No acute cardiopulmonary disease.
+3117,2,No acute cardiopulmonary finding.
+3125,2,No acute cardiopulmonary abnormality.
+3137,2,"No acute cardiopulmonary abnormalities. Specifically, no evidence of tuberculous process."
+3139,2,No acute cardiopulmonary abnormality.
+3142,2,Stable mild cardiomegaly without acute pulmonary disease.
+3143,2,1. No acute pulmonary disease.
+3146,2,No acute cardiopulmonary process.
+3154,2,"1. Severe dextroscoliosis of the thoracic spine with chronic deformity of the bilateral ribs. 2. Limited evaluation of the lungs, with basilar airspace disease/atelectasis."
+3168,2,No acute cardiopulmonary abnormalities.
+3175,2,No acute cardiopulmonary abnormality.
+3186,2,No acute cardiopulmonary abnormality.
+3212,2,Negative for acute cardiopulmonary abnormality.
+3214,2,"1. Marked interval increase in heart size with XXXX XXXX configuration, compatible with pericardial effusion. 2. Small right pleural effusion."
+3218,2,1. No acute pulmonary disease.
+3231,2,1. No acute pulmonary abnormality. 2. Stable tortuosity of the thoracic aorta. 3. Right paratracheal thickening and bilateral hilar enlargement corresponding to lymphadenopathy and XXXX pulmonary arterial enlargement visualized on XXXX chest in XXXX.
+3266,2,No acute cardiopulmonary findings.
+3270,2,Clear lungs. No acute cardiopulmonary abnormality. .
+3282,2,No acute cardiopulmonary abnormality..
+3289,2,Normal chest.
+3297,2,No acute disease.
+3302,2,No acute disease.
+3321,2,1. No acute pulmonary disease.
+3343,2,1. No acute cardiopulmonary process.
+3390,2,No evidence of active disease.
+3394,2,No acute process.
+3423,2,No acute cardiopulmonary process.
+3428,2,No acute cardiopulmonary abnormality.
+3445,2,No acute cardiopulmonary abnormality.
+3449,2,No evidence of acute thoracic XXXX.
+3462,2,1. No acute disease. 2. Small retrocardiac density may be secondary to hiatal hernia.
+3508,2,Stable bilateral pleural effusions with right-sided pleural thickening and pleural scarring. No acute disease.
+3521,2,No evidence of acute cardiopulmonary process.
+3523,2,No active disease.
+3536,2,"1. Cardiomegaly without heart failure. 2. Patchy right basilar airspace disease, atelectasis versus infiltrate. 3. Small right pleural effusion."
+3545,2,XXXX opacities in the lung bases are slightly worse XXXX compared to prior study.
+3550,2,No acute cardiopulmonary abnormality.
+3588,2,1. No acute pulmonary disease.
+3617,2,No acute cardiopulmonary disease.
+3639,2,No acute cardiopulmonary findings.
+3648,2,No acute cardiopulmonary finding.
+3652,2,No acute cardiopulmonary abnormality.
+3655,2,1. No acute cardiopulmonary abnormality. 2. Stable 11 mm right upper lobe nodule.
+3664,2,No acute radiographic cardiopulmonary process.
+3728,2,No evidence of acute thoracic XXXX.
+3741,2,No active disease.
+3745,2,No acute cardiopulmonary findings.
+3746,2,No acute cardiopulmonary abnormality.
+3772,2,1. No evidence of active disease.
+3775,2,No acute cardiopulmonary process.
+3797,2,1. Left lower lobe airspace disease and atelectasis.
+3807,2,No evidence of active disease.
+3814,2,No acute findings. Please note that fractures may not be demonstrated and consider additional imaging as clinically warranted.
+3821,2,No acute cardiopulmonary abnormality.
+3827,2,No acute cardiopulmonary process.
+3869,2,No acute cardiopulmonary abnormality.
+3882,2,Question left basilar atelectasis versus infiltrate.
+3893,2,Low lung volumes without acute cardiopulmonary abnormality.
+3905,2,Stable cardiomegaly without acute cardiopulmonary abnormality.
+3942,2,1. No acute cardiopulmonary abnormality. 2. Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis.
+3947,2,1. No evidence of active disease.
+3948,2,1. No acute cardiopulmonary process.
+3964,2,Emphysema without acute disease.
+3969,2,1. Hyperexpanded lungs suggesting emphysema. 2. No evidence of acute disease.
+3979,2,No acute cardiopulmonary abnormality.
+3988,2,1. Left midlung and basilar airspace disease. 2. Elevated left hemidiaphragm.
+1,3,There is no evidence of acute cardiopulmonary disease.
+8,3,No acute cardiopulmonary disease.
+10,3,1. No acute cardiopulmonary process.
+11,3,No acute cardiopulmonary findings.
+22,3,No acute cardiopulmonary abnormality.
+24,3,1. No acute cardiopulmonary abnormality.
+37,3,Right mid lung focal atelectasis. No other acute disease.
+42,3,No acute cardiopulmonary abnormalities.
+90,3,No evidence of active disease.
+91,3,1. Moderate right pneumothorax.
+99,3,No acute cardiopulmonary abnormality.
+105,3,No acute cardiopulmonary findings.
+152,3,No acute findings
+154,3,No acute cardiopulmonary disease.
+166,3,1. No evidence of active disease.
+172,3,1. Age-indeterminate wedge XXXX of the upper lumbar vertebral body. 2. Elevated right hemidiaphragm.
+186,3,No acute cardiopulmonary abnormalities. No evidence of ingested radiodense foreign bodies.
+200,3,1. No evidence of active disease.
+206,3,"1. Chest. There is a 2.6 cm diameter masslike density over the lingula, partially obscuring the left cardiac XXXX. This may represent a lingular mass with atelectasis. Further evaluation with CT of the chest is recommended. 2. Pelvis and left hip. There is an impacted and rotated fracture through the neck of the femur on the left. 3. Femur. Negative. 4. Left knee. Negative."
+233,3,"1. Small focal right basilar opacity with associated focal posterior right hemidiaphragm elevation and obscured right costophrenic XXXX, most compatible with small right pleural effusion and/or focal atelectasis. 2. XXXX left basilar opacity, most compatible with atelectasis."
+255,3,Negative for acute cardiopulmonary disease.
+266,3,1. No acute pulmonary abnormality. 2. Mild cardiomegaly.
+278,3,No acute cardiopulmonary abnormality.
+294,3,No acute disease.
+302,3,No acute findings
+337,3,"Minimal XXXX opacities at the posterior sulci. Otherwise, clear."
+355,3,XXXX change. Hypoinflation with chronic interstitial pattern and upper lobe bullae.
+368,3,No acute cardiopulmonary findings.
+415,3,No acute disease.
+417,3,No acute cardiopulmonary abnormality.
+431,3,No acute cardiopulmonary abnormality.
+455,3,No acute cardiopulmonary abnormality.
+457,3,1. Round density within the anterior segment of the right upper lobe. Recommend comparison with prior images. If prior images are not available consider XXXX scan for further characterization. 2. Prominent interstitial opacities which may represent changes associated with fibrosis.
+469,3,No acute cardiopulmonary disease.
+493,3,No acute cardiopulmonary disease.
+514,3,No acute cardiopulmonary findings.
+529,3,No acute cardiopulmonary abnormality.
+536,3,1. No acute radiographic cardiopulmonary process.
+563,3,1. No evidence of acute thoracic XXXX. 2. No displaced rib fractures on today's chest radiograph. .
+567,3,Minimal right middle lobe atelectasis.
+577,3,No evidence of acute cardiopulmonary process.
+578,3,No acute cardiopulmonary abnormality.
+582,3,No acute cardiopulmonary findings.
+605,3,Small nodular opacity left upper lobe may represent early infiltrate.
+609,3,1. No acute cardiopulmonary abnormality.
+611,3,1. No acute intrathoracic abnormality.
+645,3,No acute cardiopulmonary abnormality.
+647,3,1. Right basilar airspace disease. 2. Mildly prominent pulmonary XXXX.
+657,3,No acute cardiopulmonary disease.
+674,3,Low lung volumes without acute cardiopulmonary disease.
+685,3,No acute cardiopulmonary abnormalities.
+710,3,Stable chest with no acute findings.
+725,3,No acute cardiopulmonary abnormality.
+737,3,No acute cardiopulmonary abnormality identified.
+762,3,No evidence of active disease.
+776,3,"1. Coarse interstitial markings throughout the lungs, with XXXX bibasilar subsegmental atelectasis."
+805,3,No evidence of active disease.
+833,3,1. No evidence of active disease.
+837,3,No acute cardiopulmonary process.
+839,3,Normal chest.
+845,3,Minimal subsegmental atelectasis.
+846,3,No evidence of active disease.
+859,3,1. No acute radiographic cardiopulmonary process.
+906,3,"Cardiomegaly, no acute pulmonary findings"
+908,3,No acute cardiopulmonary disease
+926,3,Normal chest.
+932,3,No acute cardiopulmonary abnormality.
+938,3,Normal chest.
+953,3,Stable cardiomegaly. No acute abnormality.
+983,3,1. No acute cardiopulmonary disease. 2. Bronchiectasis.
+984,3,"Low lung volumes with scattered XXXX opacities in the bilateral lung bases, XXXX atelectasis and/or infiltrate."
+988,3,Negative for acute cardiopulmonary disease.
+1017,3,1. Basilar focal atelectasis in the lingula.
+1034,3,No active disease.
+1069,3,1. Emphysema. 2. No acute abnormality.
+1102,3,"Cardiomegaly with probable mild interstitial edema and bilateral pleural effusions, right greater than left."
+1119,3,No acute cardiopulmonary abnormality.
+1126,3,1. No acute cardiopulmonary process. 2. Stable appearance of the thoracic aorta. 3. Mild degenerative changes of the thoracic spine.
+1135,3,No XXXX acute findings.
+1149,3,No acute cardiopulmonary abnormality.
+1170,3,No acute cardiopulmonary abnormality.
+1171,3,Right basilar airspace disease.
+1191,3,No acute cardiopulmonary abnormality identified.
+1203,3,1. Patchy opacity in the left upper lobe. This may represent tuberculosis or atypical pneumonia.
+1225,3,No acute abnormality.
+1253,3,1. No evidence of active disease.
+1262,3,1. Pneumothorax. 2. Low lung volumes.
+1267,3,No acute cardiopulmonary abnormality.
+1290,3,No acute cardiopulmonary disease.
+1302,3,Clear lungs.
+1306,3,No evidence of acute cardiopulmonary process.
+1308,3,No acute cardiopulmonary process.
+1335,3,1. No acute pulmonary disease.
+1339,3,Small right-sided pneumothorax only visible on the left lateral decubitus film. Left lung is clear.
+1341,3,No acute cardiopulmonary abnormality.
+1349,3,1. No evidence of active disease.
+1356,3,No acute cardiopulmonary abnormality.
+1367,3,No acute cardiopulmonary findings.
+1372,3,"1. Bibasilar interstitial opacities, which may represent atypical infection or infiltration. 2. Mild mediastinal prominence, which may be secondary to enlarged mediastinal lymph nodes. Correlation with the patient's known diagnosis of Hodgkin's lymphoma is recommended."
+1374,3,No acute cardiopulmonary process.
+1393,3,1. No evidence of active disease.
+1398,3,No acute cardiopulmonary abnormality.
+1402,3,No evidence of acute cardiopulmonary process.
+1408,3,1. No acute cardiopulmonary abnormality.
+1436,3,"1. Hyperinflation with air trapping versus inspiratory XXXX. 2. Right apical opacity may represent infiltrate or scarring. 3. Right mediastinal nodular density may represent XXXX of XXXX, XXXX on end. If there is clinical concern for malignancy, CT of the chest is recommended for further characterization."
+1445,3,1. Left basilar airspace disease with associated small bilateral pleural effusions. 2. Interval removal of right chest tube with increased elevation of right hemidiaphragm and XXXX right basilar atelectasis.
+1462,3,No acute cardiopulmonary abnormality.
+1473,3,1. No acute cardiopulmonary process.
+1481,3,No acute cardiopulmonary abnormality.
+1483,3,1. No evidence of active disease.
+1514,3,"1. XXXX opacities in the left XXXX, XXXX subsegmental atelectasis or scar. Otherwise, no radiographic evidence of acute cardiopulmonary process."
+1519,3,"Low lung volumes with asymmetric elevation of the right hemidiaphragm, of uncertain chronicity. No acute cardiopulmonary abnormalities."
+1527,3,1. Emphysematous change without acute cardiopulmonary abnormality.
+1537,3,1. No acute cardiopulmonary process.
+1540,3,No acute cardiopulmonary findings.
+1548,3,No acute cardiopulmonary abnormality.
+1569,3,No acute pulmonary disease.
+1571,3,1. Left midlung mass. The appearance suggests a primary pulmonary neoplasm. 2. Left pleural effusion. 3. Air-fluid level behind the heart. This probably represents a hiatal hernia. 4. XXXX right lung atelectasis.
+1581,3,"1. 2 right upper lobe pulmonary nodules, the largest measuring approximately 12 mm. Recommend comparison with prior images to determine stability. If prior images are not available, consider XXXX scan for further characterization."
+1599,3,No evidence of active cardiopulmonary disease.
+1607,3,No acute cardiopulmonary abnormality.
+1624,3,Cardiomegaly without heart failure findings
+1652,3,1. No acute cardiopulmonary abnormalities. 2. No acute bony abnormalities. .
+1665,3,1. No acute cardiopulmonary abnormalities.
+1667,3,No acute cardiopulmonary disease.
+1670,3,No active disease.
+1675,3,XXXX change. Hypoinflation with no visible active cardiopulmonary disease.
+1676,3,Emphysematous changes with nodular densities projecting over right anterior fifth and sixth ribs. The nodules are XXXX dense than the ribs and may be pleural based. Correlate with XXXX scan if available.
+1711,3,No acute findings
+1715,3,No acute findings
+1717,3,No acute process.
+1718,3,Non-specific increased interstitial opacities. Consider atypical infection or edema.
+1719,3,No acute cardiopulmonary abnormality.
+1724,3,Mildly hyperinflated lungs with upper lobe lucencies suggesting obstructive pulmonary disease and emphysema. No superimposed focal airspace consolidation.
+1731,3,No acute cardiopulmonary abnormality..
+1740,3,1. Right mid lung opacity. The appearance XXXX that of a large pleural plaque. 2. Right base airspace disease. The appearance XXXX that of scarring.
+1748,3,No acute cardiopulmonary findings.
+1768,3,No acute cardiopulmonary abnormality.
+1793,3,No acute cardiopulmonary abnormality.
+1794,3,No acute cardiopulmonary process.
+1797,3,No acute cardiopulmonary abnormality.
+1800,3,Hyperexpanded but clear lungs.
+1802,3,No acute cardiopulmonary finding.
+1811,3,There is mild cardiomegaly without heart failure.
+1816,3,1. No acute cardiopulmonary disease.
+1852,3,Negative for acute cardiopulmonary disease.
+1856,3,No acute cardiopulmonary findings.
+1863,3,Mild cardiomegaly without acute pulmonary disease.
+1865,3,No acute abnormality.
+1879,3,No acute cardiopulmonary findings.
+1880,3,1. No acute cardiopulmonary disease. 2. 8mm left lateral midlung nodule. Recommend comparison with prior images. If prior images are not available than further evaluation with CT chest is recommended.
+1884,3,1. No evidence of active disease.
+1894,3,No acute disease.
+1895,3,No acute cardiopulmonary abnormality.
+1913,3,No acute cardiopulmonary finding.
+1914,3,Bilateral interstitial opacities. These findings are concerning for pneumonia.
+1934,3,No acute cardiopulmonary disease.
+1937,3,1. No evidence of active disease.
+1946,3,No acute abnormality.
+1947,3,No acute findings
+1962,3,No acute cardiopulmonary abnormality.
+1968,3,1. No acute cardiopulmonary abnormality. 2. Nondiagnostic lateral view.
+1981,3,No acute cardiopulmonary abnormality.
+1985,3,1. No acute pulmonary disease.
+2020,3,No acute cardiopulmonary process.
+2058,3,No acute disease.
+2070,3,1. No acute radiographic cardiopulmonary process.
+2096,3,No acute cardiopulmonary process.
+2098,3,No acute cardiopulmonary findings.
+2130,3,"1. Cardiomegaly with interstitial pulmonary edema. 2. Multiple pulmonary nodules, most compatible with metastases. 3. Small bilateral pleural effusions."
+2138,3,1. No acute cardiopulmonary abnormality. 2. Focal opacity in the left midlung overlying the 9th posterior rib XXXX represents healing rib callus.
+2140,3,No acute pulmonary disease.
+2145,3,No acute cardiopulmonary disease.
+2169,3,"1. No evidence of active disease. 2. Emphysema with large right upper lobe bullae. 3. Scattered XXXX opacities, XXXX scarring."
+2199,3,1. Bronchiectasis with patchy airspace disease.
+2214,3,1. No acute cardiopulmonary process.
+2227,3,"Increasing basilar interstitial reticular opacity, subsegmental atelectasis versus interstitial edema or infiltrate."
+2254,3,Clear lungs. No acute cardiopulmonary abnormality.
+2256,3,1. No acute pulmonary disease.
+2291,3,No acute abnormality.
+2298,3,No acute cardiopulmonary abnormality.
+2304,3,No acute cardiopulmonary findings.
+2336,3,Hyperinflation without acute pulmonary disease.
+2357,3,No acute cardiopulmonary findings.
+2371,3,No acute cardiopulmonary abnormality.
+2387,3,1. No evidence of active disease.
+2393,3,Hyperexpanded but clear lungs.
+2395,3,No acute cardiopulmonary abnormalities.
+2406,3,No active disease.
+2439,3,Hyperinflation without acute disease.
+2451,3,Chest. No acute cardiopulmonary findings. Right knee. 1. Severe degenerative joint disease. 2. No acute bony abnormality.
+2456,3,"1. No acute abnormality of the chest. 2. Mild cardiomegaly. 3. Question XXXX fracture of right proximal humerus, incompletely evaluated."
+2467,3,1. Several small nodules in the right upper lung. The appearance XXXX subsegmental atelectasis or small nodules. Correlation with prior images would be helpful.
+2485,3,"Bibasilar airspace disease and bilateral pleural effusions, left greater than right."
+2524,3,No acute process.
+2532,3,Cardiomegaly with probable interlobar pleural thickening and central interstitial edema.
+2545,3,No acute cardiopulmonary disease.
+2555,3,No acute abnormality.
+2572,3,No evidence of active cardiopulmonary disease or suspicious pulmonary nodules.
+2575,3,Clear lungs. No acute cardiopulmonary abnormality. .
+2585,3,Right middle lobe airspace disease.
+2587,3,No acute cardiopulmonary process.
+2591,3,No acute cardiopulmonary process.
+2633,3,"1. XXXX nodular density in the anterior costophrenic XXXX, XXXX representing a granuloma."
+2665,3,No acute cardiopulmonary process.
+2685,3,No acute disease.
+2700,3,No acute preoperative findings.
+2748,3,No evidence of active disease.
+2758,3,"No acute or active cardiac, pulmonary or pleural disease."
+2761,3,"1. Interval development of patchy right upper lobe airspace opacities, concerning for pneumonia. 2. Stable chronic interstitial opacities, XXXX scarring."
+2768,3,1. No acute pulmonary disease.
+2802,3,Hyperexpanded but clear lungs.
+2817,3,1. Hyperlucency with XXXX apical pleural XXXX. 2. XXXX right mid lung pleural thickening or scarring.
+2818,3,1. Increased left upper lobe opacity could be due to atelectasis or infiltrate. 2. Emphysema.
+2819,3,No active disease.
+2827,3,1. Right-sided pneumothorax with 10 mm maximal thickness. 2. Probable right 8th rib fracture. 3. Round XXXX bullet overlying the T10 vertebral body.
+2870,3,No evidence of acute cardiopulmonary process.
+2903,3,No acute cardiopulmonary findings.
+2918,3,Normal chest.
+2928,3,"1. No acute cardiopulmonary abnormalities. 2. Large hiatal hernia, unchanged from prior."
+2930,3,No acute cardiopulmonary abnormality.
+2952,3,No acute cardiopulmonary findings.
+2963,3,1. No acute cardiopulmonary process.
+2969,3,1. Moderate severe emphysema. 2. No acute cardiopulmonary abnormality.
+2976,3,Hyperexpanded but clear lungs.
+3006,3,1. Cardiomegaly. 2. No evidence of active disease.
+3010,3,No acute cardiopulmonary abnormality.
+3018,3,No acute cardiopulmonary findings.
+3028,3,No evidence of acute cardiopulmonary process.
+3032,3,No active disease.
+3042,3,1. No interval change in XXXX position of the stable appearing bipolar dual-XXXX cardiac pacemaker overlying the left hemithorax. 2. No acute cardiopulmonary abnormality.
+3043,3,No acute disease.
+3044,3,No evidence of acute cardiopulmonary process.
+3056,3,"1. Right lower lobe airspace disease with associated right pleural effusion. 2. Obscured right lateral heart XXXX, consider repeat chest x-XXXX in 4-6 weeks."
+3072,3,"1. No acute cardiopulmonary abnormalities. 2. Extensive bilateral bronchiectasis, cystic changes, and scarring, XXXX from the patient's cystic fibrosis. ."
+3094,3,No acute cardiopulmonary abnormality.
+3097,3,No acute cardiopulmonary disease.
+3117,3,No acute cardiopulmonary findings.
+3125,3,No acute cardiopulmonary abnormality.
+3137,3,No acute cardiopulmonary abnormality.
+3139,3,No acute cardiopulmonary abnormality.
+3142,3,Stable mild cardiomegaly without acute pulmonary abnormality.
+3143,3,1. No acute pulmonary disease.
+3146,3,No acute cardiopulmonary process.
+3154,3,"1. Limited evaluation of the lungs, with chronic changes similar to the prior study from XXXX."
+3168,3,No acute cardiopulmonary abnormality.
+3175,3,"No acute cardiopulmonary abnormality. Specifically, no radiographic evidence of active tuberculosis."
+3186,3,No acute cardiopulmonary abnormality.
+3212,3,Negative for acute cardiopulmonary abnormality.
+3214,3,"1. Marked interval increase in heart size with XXXX XXXX configuration, compatible with pericardial effusion. 2. Small right pleural effusion."
+3218,3,1. No acute pulmonary disease.
+3231,3,1. No acute pulmonary abnormality. 2. Stable tortuosity of the descending thoracic aorta. 3. Right paratracheal thickening and bilateral hilar enlargement corresponding to lymphadenopathy and XXXX pulmonary arterial enlargement visualized on XXXX chest in XXXX.
+3266,3,No acute cardiopulmonary findings.
+3270,3,Clear lungs. No acute cardiopulmonary abnormality. .
+3282,3,"Low lung volumes bilaterally, otherwise grossly clear lungs."
+3289,3,Normal chest.
+3297,3,No acute disease.
+3302,3,No acute disease.
+3321,3,1. No acute pulmonary disease.
+3343,3,1. No acute cardiopulmonary process.
+3390,3,No evidence of active disease.
+3394,3,No acute process.
+3423,3,No acute cardiopulmonary process.
+3428,3,No acute cardiopulmonary abnormality.
+3445,3,No acute cardiopulmonary abnormality.
+3449,3,No evidence of acute thoracic XXXX.
+3462,3,1. Small retrocardiac density may be secondary to hiatal hernia. 2. Clear lungs.
+3508,3,Stable bilateral pleural effusions with right-sided pleural thickening and scarring. No acute disease.
+3521,3,No evidence of acute cardiopulmonary process.
+3523,3,No active disease.
+3536,3,1. Cardiomegaly without heart failure. 2. Right lower lobe pneumonia.
+3545,3,XXXX opacities in the lung bases are slightly worse XXXX compared to prior study.
+3550,3,No acute cardiopulmonary abnormality.
+3588,3,1. No acute pulmonary disease.
+3617,3,No acute cardiopulmonary disease.
+3639,3,No acute cardiopulmonary findings.
+3648,3,No acute cardiopulmonary finding.
+3652,3,No acute cardiopulmonary abnormality.
+3655,3,"1. No acute cardiopulmonary abnormality. 2. Stable right upper lobe nodule, suggestive of granuloma."
+3664,3,No acute radiographic cardiopulmonary process.
+3728,3,No evidence of acute thoracic XXXX.
+3741,3,No active disease.
+3745,3,No acute cardiopulmonary findings.
+3746,3,No acute cardiopulmonary abnormality..
+3772,3,No evidence of active disease.
+3775,3,No acute cardiopulmonary process.
+3797,3,1. Left lower lobe airspace disease and atelectasis.
+3807,3,No acute pulmonary disease. No suspicious pulmonary mass or nodule.
+3814,3,No acute findings. Please note that fractures may not be demonstrated and consider additional imaging as clinically warranted.
+3821,3,No acute cardiopulmonary abnormality.
+3827,3,No acute cardiopulmonary process.
+3869,3,No acute cardiopulmonary abnormality.
+3882,3,Question left basilar atelectasis versus infiltrate.
+3893,3,Low lung volumes without acute cardiopulmonary abnormality.
+3905,3,Stable cardiomegaly without acute cardiopulmonary abnormality.
+3942,3,1. No acute cardiopulmonary abnormality. 2. Interval worsening of the moderate thoracolumbar dextroscoliosis with mild exaggeration of normal thoracic kyphosis.
+3947,3,1. No evidence of active disease.
+3948,3,1. No acute cardiopulmonary process.
+3964,3,Emphysema without acute disease.
+3969,3,1. Hyperexpanded lungs suggesting emphysema. 2. No evidence of acute disease.
+3979,3,No acute cardiopulmonary abnormality.
+3988,3,1. Left midlung and basilar airspace disease. 2. Elevated left hemidiaphragm.

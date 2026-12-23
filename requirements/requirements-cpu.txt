@@ -1,0 +1,7 @@
+# Scoring, reference baselines, router and figures (Table 5 scores, Fig. 4, Table 7).
+# Versions used for the paper (Python 3.13.18, Linux, CPU).
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2

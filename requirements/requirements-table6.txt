@@ -1,0 +1,10 @@
+# Table 6 on Google Colab, 23 December 2026 (Python 3.13.18, torch 2.14.1 from the Colab image).
+transformers==5.27.1
+tokenizers==0.23.3
+accelerate==1.16.0
+bitsandbytes==0.51.0
+sentence-transformers==6.3.0
+textstat==0.7.13
+sentencepiece==0.2.3
+pandas
+# scispacy==0.5.5 is installed separately with --no-deps (only its UMLS knowledge-base reader is used)

@@ -1,0 +1,6 @@
+# Table 8 on Google Colab, 23 December 2026 (Python 3.13.18).
+# Afterwards: python -m spacy download en_core_web_lg   (en_core_web_lg 3.8.0 was used)
+presidio-analyzer==2.2.366
+spacy==3.8.21
+pandas
+numpy

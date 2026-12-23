@@ -1,0 +1,7 @@
+Redaction threshold 0.35; overlap match; XXXX placeholders not scored.
+with regex: micro precision 0.859, recall 0.887, F1 0.873; identifiers caught by any recogniser 0.893
+  reports with at least one residual identifier: 173 of 300; residual identifiers in total: 261
+without regex: micro precision 0.816, recall 0.637, F1 0.716; identifiers caught by any recogniser 0.700
+PHI_conf on OpenI dev: 0.974 of reports below 0.02 (max 0.30)
+PHI_conf on OpenI test: 0.980 of reports below 0.02 (max 0.30)
+PHI_conf on OpenI test_surrogate: 0.447 of reports below 0.02 (max 0.30)

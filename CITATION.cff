@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "PARS: Privacy-Aware Radiology Simplification (code and results)"
+authors:
+  - family-names: Mazumdar
+    given-names: Hirak
+    affiliation: "Department of Computer Engineering-AI & BigData, Marwadi University, Rajkot, India"
+    email: hirak.mazumdar@marwadieducation.edu.in
+  - family-names: Singh
+    given-names: Sunil Kumar
+    affiliation: "Manipal Institute of Technology Bengaluru, Manipal Academy of Higher Education, Bengaluru, India"
+    email: sunil.singh@manipal.edu
+repository-code: "https://github.com/hirakmaa/PARS"
+license: MIT
+date-released: 2026-12-23
+version: "1.0.0"
+preferred-citation:
+  type: article
+  title: "Privacy-Aware Edge-Cloud Simplification of Radiology Reports for Patients Using Fine-Tuned Language Models"
+  authors:
+    - family-names: Mazumdar
+      given-names: Hirak
+    - family-names: Singh
+      given-names: Sunil Kumar
+  journal: "IEEE Open Journal of the Computer Society (under review)"
+  year: 2026

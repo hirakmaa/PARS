@@ -1,0 +1,195 @@
+report_id,term,linked,cui,canonical,matched_form,n_candidates
+666,borderline cardiomegaly,False,,,,
+666,chronic changes,True,C0392747,Changing,changes,1.0
+666,infiltrate,True,C0332448,Infiltration,infiltrate,1.0
+242,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1577,low lung volumes,False,,,,
+1577,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1370,infiltrates,True,C0332448,Infiltration,infiltrates,1.0
+1370,clinically,False,,,,
+1370,consider,False,,,,
+1370,further,True,C1517331,Further,further,1.0
+1370,evaluation,True,C0220825,Evaluation,evaluation,2.0
+1370,indicated,False,,,,
+818,pneumonia,True,C0032285,Pneumonia,pneumonia,1.0
+818,upper lobe,True,C0225756,Structure of upper lobe of lung,upper lobe,1.0
+630,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+3627,radiographic,False,,,,
+3627,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2754,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+259,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+591,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+591,age-indeterminate,False,,,,
+591,wedging,False,,,,
+591,midthoracic,False,,,,
+591,vertebral bodies,True,C0223084,Body of vertebra,vertebral bodies,1.0
+1322,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1412,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1412,pulmonary,True,C4522268,Pulmonary (intended site),pulmonary,3.0
+3304,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+244,radiographic,False,,,,
+244,acute cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+244,no radiographic evidence,False,,,,
+1189,radiographic,False,,,,
+1189,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1189,process,True,C1522240,Process,process,1.0
+3903,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1329,concerning for,False,,,,
+1329,metastatic disease,True,C1513183,Metastatic Lesion,metastatic disease,4.0
+2933,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2933,pulmonary,True,C4522268,Pulmonary (intended site),pulmonary,3.0
+1788,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1788,abnormality,True,C1704258,Abnormality,abnormality,1.0
+64,apical,True,C0205111,Apical,apical,1.0
+64,pneumothorax,True,C0032326,Pneumothorax,pneumothorax,1.0
+961,opacity,True,C0029053,Decreased translucency,opacity,1.0
+961,midlung,False,,,,
+961,examinations,True,C0031809,Physical Examination,examinations,1.0
+961,evaluation,True,C0220825,Evaluation,evaluation,2.0
+3829,cardiomegaly,True,C0018800,Cardiomegaly,cardiomegaly,1.0
+3829,central pulmonary vasculature,False,,,,
+3829,atelectasis,True,C0004144,Atelectasis,atelectasis,1.0
+3829,infiltrate,True,C0332448,Infiltration,infiltrate,1.0
+2279,cardiomegaly,True,C0018800,Cardiomegaly,cardiomegaly,1.0
+2279,bibasilar infiltrates,True,C0332448,Infiltration,infiltrates,1.0
+2279,atelectasis,True,C0004144,Atelectasis,atelectasis,1.0
+2279,versus,False,,,,
+3595,cardiomegaly,True,C0018800,Cardiomegaly,cardiomegaly,1.0
+3595,interstitium,False,,,,
+3595,volume overload,True,C0546817,Fluid overload,volume overload,1.0
+3595,aeration,False,,,,
+3595,basilar,False,,,,
+3595,effusion,True,C0013687,effusion,effusion,1.0
+3595,prominent,False,,,,
+934,pulmonary edema,True,C0034063,Pulmonary Edema,pulmonary edema,1.0
+934,heart failure,True,C0018801,Heart failure,heart failure,2.0
+2275,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2275,radiographic,False,,,,
+3817,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2513,hiatal hernia,True,C3489393,Hiatal Hernia,hiatal hernia,1.0
+2513,atelectasis,True,C0004144,Atelectasis,atelectasis,1.0
+615,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+615,nodules,True,C0028259,Nodule,nodules,1.0
+615,suspicious,True,C0750493,Suspicious,suspicious,1.0
+2370,airspace disease,False,,,,
+2370,pneumonia,True,C0032285,Pneumonia,pneumonia,1.0
+2370,pleural effusion,True,C0032227,Pleural effusion disorder,pleural effusion,2.0
+1687,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1687,abnormality,True,C1704258,Abnormality,abnormality,1.0
+1687,gastroesophageal,False,,,,
+1687,junction,True,C1706311,Junction Device,junction,1.0
+336,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+336,process,True,C1522240,Process,process,1.0
+3001,pulmonary,True,C4522268,Pulmonary (intended site),pulmonary,3.0
+3001,pleural,True,C1522720,Pleural,pleural,3.0
+3001,effusions,True,C0013687,effusion,effusions,1.0
+735,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+735,acute,True,C0205178,acute,acute,1.0
+2483,pulmonary vascular congestion,False,,,,
+2483,prosthetic aortic valve,False,,,,
+510,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1991,subsegmental atelectasis,True,C0004144,Atelectasis,atelectasis,1.0
+1991,scarring,True,C0008767,Cicatrization,scarring,2.0
+1991,infiltrate,True,C0332448,Infiltration,infiltrate,1.0
+1991,central vascular congestion,False,,,,
+1991,bronchovascular crowding,False,,,,
+2396,airspace disease,False,,,,
+2396,edema,True,C0013604,Edema,edema,1.0
+3391,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+3391,abnormality,True,C1704258,Abnormality,abnormality,1.0
+305,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+240,advanced degenerative disc disease,False,,,,
+240,arthritis,True,C0003864,Arthritis,arthritis,1.0
+240,degenerative disc disease,True,C0158266,Intervertebral Disc Degeneration,degenerative disc disease,1.0
+240,lumbosacral spine,False,,,,
+2263,cardiomegaly,True,C0018800,Cardiomegaly,cardiomegaly,1.0
+2263,atelectasis,True,C0004144,Atelectasis,atelectasis,1.0
+691,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2527,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2527,scapula,True,C0036277,Bone structure of scapula,scapula,1.0
+2527,unremarkable,True,C0205307,Normal,unremarkable,1.0
+854,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+854,nonsclerotic,False,,,,
+854,metastatic,True,C0036525,Metastatic to,metastatic,2.0
+854,sclerotic,True,C0036429,Sclerosis,sclerotic,1.0
+854,vertebral,True,C0549207,Bone structure of spine,vertebral,1.0
+329,stable appearance,True,C0700364,Appearance,appearance,1.0
+2760,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2760,abnormality,True,C1704258,Abnormality,abnormality,1.0
+699,cardiomegaly,True,C0018800,Cardiomegaly,cardiomegaly,1.0
+699,interstitial opacities,False,,,,
+699,pulmonary edema,True,C0034063,Pulmonary Edema,pulmonary edema,1.0
+699,differential diagnosis,True,C0011906,Differential Diagnosis,differential diagnosis,1.0
+699,inflammation,True,C0021368,Inflammation,inflammation,1.0
+699,aspiration,True,C2712334,Actual Aspiration,aspiration,2.0
+2795,diffuse reticulonodular pattern,False,,,,
+2795,heart failure,True,C0018801,Heart failure,heart failure,2.0
+2795,opportunistic infection,True,C0029118,Opportunistic Infections,opportunistic infection,1.0
+2795,idiopathic interstitial pneumonitis,True,C2350236,Idiopathic Interstitial Pneumonias,idiopathic interstitial pneumonitis,1.0
+1160,parenchymal scarring,False,,,,
+1160,pleural thickening,True,C0264545,Thickening of pleura,pleural thickening,1.0
+1160,active pulmonary tuberculosis pneumonia,False,,,,
+1160,stable left upper lobe collapse,False,,,,
+3933,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1384,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2179,hyperexpansion,False,,,,
+2179,acute process,True,C1522240,Process,process,1.0
+1129,cardiomegaly,True,C0018800,Cardiomegaly,cardiomegaly,1.0
+1129,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1133,copd,True,C0024117,Chronic Obstructive Airway Disease,copd,1.0
+1122,intrathoracic,True,C0595836,Intrathoracic Route of Drug Administration,intrathoracic,1.0
+1122,abnormality,True,C1704258,Abnormality,abnormality,1.0
+632,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+632,abnormality,True,C1704258,Abnormality,abnormality,1.0
+792,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2326,cardiomegaly,True,C0018800,Cardiomegaly,cardiomegaly,1.0
+2326,pulmonary,True,C4522268,Pulmonary (intended site),pulmonary,3.0
+2326,acute,True,C0205178,acute,acute,1.0
+3551,acute findings,True,C0243095,Finding,finding,3.0
+2210,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2210,process,True,C1522240,Process,process,1.0
+313,diffuse infection,True,C3714514,Infection,infection,2.0
+313,heart failure,True,C0018801,Heart failure,heart failure,2.0
+313,pleural effusions,True,C0032227,Pleural effusion disorder,pleural effusions,1.0
+2094,radiographic,False,,,,
+2094,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+556,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1732,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2409,groundglass,False,,,,
+2409,interstitial,True,C0596790,interstitial,interstitial,2.0
+2409,stable,True,C0205360,Stable status,stable,1.0
+2409,significant change,False,,,,
+721,pulmonary nodules,True,C0748164,Multiple Pulmonary Nodules,pulmonary nodules,1.0
+1409,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+3090,pleural effusion,True,C0032227,Pleural effusion disorder,pleural effusion,2.0
+794,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+794,acute,True,C0205178,acute,acute,1.0
+2197,atelectasis,True,C0004144,Atelectasis,atelectasis,1.0
+2197,infiltrate,True,C0332448,Infiltration,infiltrate,1.0
+2197,anterior,True,C0205094,Anterior,anterior,1.0
+2197,segment,True,C0441635,Anatomical segmentation,segment,1.0
+3362,pulmonary,True,C4522268,Pulmonary (intended site),pulmonary,3.0
+3362,abnormality,True,C1704258,Abnormality,abnormality,1.0
+3541,atelectasis,True,C0004144,Atelectasis,atelectasis,1.0
+3541,focal,True,C0205234,Focal,focal,1.0
+662,radiographic,False,,,,
+662,acute cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+662,no radiographic evidence,False,,,,
+2295,intrathoracic,True,C0595836,Intrathoracic Route of Drug Administration,intrathoracic,1.0
+2295,abnormality,True,C1704258,Abnormality,abnormality,1.0
+978,cardiomegaly,True,C0018800,Cardiomegaly,cardiomegaly,1.0
+978,pleural effusions,True,C0032227,Pleural effusion disorder,pleural effusions,1.0
+2518,pulmonary,True,C4522268,Pulmonary (intended site),pulmonary,3.0
+2518,acute,True,C0205178,acute,acute,1.0
+2518,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+2538,radiographic,False,,,,
+256,postoperative,True,C0032790,Postoperative Period,postoperative,1.0
+256,upper lobe,True,C0225756,Structure of upper lobe of lung,upper lobe,1.0
+256,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+256,visible active,False,,,,
+3177,copd,True,C0024117,Chronic Obstructive Airway Disease,copd,1.0
+197,hyperexpanded,False,,,,
+944,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+1207,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+3625,cardiopulmonary,True,C0553534,Cardiopulmonary,cardiopulmonary,1.0
+3820,pulmonary,True,C4522268,Pulmonary (intended site),pulmonary,3.0
