@@ -7,7 +7,7 @@ Code, prediction files and result tables for the paper
 > H. Mazumdar and S. K. Singh, "Privacy-Aware Edge–Cloud Simplification of Radiology Reports for Patients Using
 > Fine-Tuned Language Models," *IEEE Open Journal of the Computer Society*, under review, 2026.
 
-**Authors.** Hirak Mazumdar, Department of Computer Engineering–AI & BigData.
+**Authors.** Hirak Mazumdar, Department of Computer Engineering–AI & BigData. Director of HIRAK Lab
 (hirakm.tech.ece@gmail.com); Sunil Kumar Singh, Manipal Institute of Technology Bengaluru, Manipal
 Academy of Higher Education, Bengaluru, India (sunil.singh@manipal.edu).
 
