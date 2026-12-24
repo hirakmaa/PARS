@@ -7,8 +7,8 @@ Code, prediction files and result tables for the paper
 > H. Mazumdar and S. K. Singh, "Privacy-Aware Edge–Cloud Simplification of Radiology Reports for Patients Using
 > Fine-Tuned Language Models," *IEEE Open Journal of the Computer Society*, under review, 2026.
 
-**Authors.** Hirak Mazumdar, Department of Computer Engineering–AI & BigData, Marwadi University, Rajkot, India
-(hirak.mazumdar@marwadieducation.edu.in); Sunil Kumar Singh, Manipal Institute of Technology Bengaluru, Manipal
+**Authors.** Hirak Mazumdar, Department of Computer Engineering–AI & BigData.
+(hirakm.tech.ece@gmail.com); Sunil Kumar Singh, Manipal Institute of Technology Bengaluru, Manipal
 Academy of Higher Education, Bengaluru, India (sunil.singh@manipal.edu).
 
 The pipeline de-identifies a chest X-ray report on an on-premise gateway, routes it to an on-premise (edge) or
