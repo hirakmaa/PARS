@@ -1,5 +1,7 @@
 # PARS: Privacy-Aware Radiology Simplification
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25667491.svg)](https://doi.org/10.5281/zenodo.25667491)
+
 Edge–cloud simplification of radiology reports for patients.
 
 Code, prediction files and result tables for the paper
@@ -151,4 +153,6 @@ ROUGE (Lin, 2004); LexRank (Erkan and Radev, JAIR 2004).
 ## Licence and citation
 
 Code: MIT licence (`LICENSE`). Model weights and the adapters follow the licences of their base models (the Llama-3-8B
-adapter is distributed under the Llama 3 Community License). Please cite the paper (see `CITATION.cff`).
+adapter is distributed under the Llama 3 Community License). Please cite the paper (see `CITATION.cff`). The code and results of release v1.1 are archived on Zenodo: H. Mazumdar and S. K. Singh,
+"PARS: Privacy-Aware Radiology Simplification (code, predictions and results)," v1.1, Zenodo, 2026,
+doi: [10.5281/zenodo.25667491](https://doi.org/10.5281/zenodo.25667491).
