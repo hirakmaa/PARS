@@ -29,8 +29,9 @@ them for patients. Every number in the paper can be recomputed from this reposit
 | `results/table8/` | de-identification by category, PHI_conf and residual identifiers (Table 8) |
 | `figures/` | Fig. 4 and a ROUGE-L forest plot, produced by `scripts/make_figures.py` |
 | `requirements/` | pinned package lists for each part (see *Software versions*) |
+| `docs/PARS_Supplement.pdf` | supplementary material of the paper (S1–S6): prompts, rubric, detailed results with CIs, error lists, run settings, router calibration |
 
-The LoRA adapters of the two fine-tuned models (Qwen3-14B cloud model, 257 MB; Llama-3-8B edge model, 168 MB) are
+The LoRA adapters of the two fine-tuned models (Qwen3-14B cloud model, 240 MB; Llama-3-8B edge model, 158 MB) are
 attached to the GitHub release **v1.0** of this repository, because they exceed the GitHub file-size limit.
 
 ## Quick check without a GPU (Table 5, Fig. 4, Table 7)

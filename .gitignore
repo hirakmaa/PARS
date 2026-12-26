@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+out/
+preds/
+phi/
+explain/
+*.safetensors
+indiana_reports.csv
+indiana_projections.csv
+data/openi_split_seed42.csv
