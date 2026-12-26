@@ -1,0 +1,30 @@
+{
+  "title": "PARS: Privacy-Aware Radiology Simplification (code, predictions and results)",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "description": "<p>Code, prediction files, result tables and supplementary material for the paper “Privacy-Aware Edge–Cloud Simplification of Radiology Reports for Patients Using Fine-Tuned Language Models” by H. Mazumdar and S. K. Singh (under review).</p><p>The pipeline de-identifies a chest X-ray report on an on-premise gateway, routes it to an edge (Llama-3-8B) or institution-controlled cloud (Qwen3-14B) model, generates the impression, detects complex terms and explains them for patients. The archive holds the report IDs of the OpenI split, the impressions predicted by every model for the 300 test reports, ROUGE scores with bootstrap confidence intervals, the explanation, routing and de-identification results, the notebooks and scripts that produce them, and the 11-page supplementary material (docs/PARS_Supplement.pdf). No report text is included; the public OpenI reports are needed to recompute the scores. The LoRA adapters of the two fine-tuned models are attached to GitHub release v1.0 of the repository.</p>",
+  "creators": [
+    {
+      "name": "Mazumdar, Hirak",
+      "affiliation": "Department of Computer Engineering-AI & BigData, Marwadi University, Rajkot, India"
+    },
+    {
+      "name": "Singh, Sunil Kumar",
+      "affiliation": "Manipal Institute of Technology Bengaluru, Manipal Academy of Higher Education, Bengaluru, India"
+    }
+  ],
+  "keywords": [
+    "radiology report simplification",
+    "patient-facing explanation",
+    "large language models",
+    "QLoRA",
+    "edge computing",
+    "privacy-aware routing",
+    "de-identification",
+    "UMLS",
+    "OpenI chest X-ray"
+  ]
+}
